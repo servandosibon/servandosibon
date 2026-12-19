@@ -20,4 +20,4 @@ I'm a final year student of the dual degree in mathematics and computer science 
 ### 📫 Contact
 * **LinkedIn:** www.linkedin.com/in/servandosibon
 * **Email:** servandosimu@gmail.com
-* **Website / Portfolio:** https://servandosibonmunoz.github.io
+* **Website / Portfolio:** https://servandosm.github.io
