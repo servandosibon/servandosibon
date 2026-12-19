@@ -5,15 +5,15 @@ I'm a final year student of the dual degree in mathematics and computer science 
 ---
 
 ### 🛠️ Tech Stack & Tools
-* **Languages:** Python, JavaScript, SQL *(adjust to yours)*
-* **Libraries / Frameworks:** Pandas, Scikit-learn, React *(edit as needed)*
+* **Languages:** Python, JavaScript, SQL, MATLAB, R, Haskell.
+* **Libraries / Frameworks:** Pandas, Scikit-learn, React, Tensorflow, Keras.
 * **Tools:** Git, GitHub, VS Code
 
 ---
 
 ### 🚀 Featured Projects
-* **Traffic sign project: https://github.com/servandosibon/Traffic-sign-recognition-project** — Brief 1-line description explaining what problem it solves or what you learned building it.
-* **Covid 19 project: https://github.com/servandosibon/Covid-19-project** — Another short, clear, and direct description.
+* **Traffic sign project: https://github.com/servandosibon/Traffic-sign-recognition-project** 
+* **Covid 19 project: https://github.com/servandosibon/Covid-19-project** 
 
 ---
 
